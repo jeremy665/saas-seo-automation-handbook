@@ -12,3 +12,4 @@ markdown_extensions:
   - fenced_code
   - toc:
       permalink: true
+  - Developer Documentation SEO Handbook (2026): developer-documentation-seo-2026.md
