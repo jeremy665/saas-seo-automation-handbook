@@ -1,0 +1,14 @@
+site_name: SaaS SEO Automation Technical Handbook (2026)
+site_url: https://saas-seo-automation-handbook.readthedocs.io/en/latest/
+site_description: Production architecture handbook for programmatic technical SEO, SERP grounding, WordPress REST publishing, and crawl verification for SaaS teams.
+site_author: Jeremy Adams
+theme:
+  name: readthedocs
+nav:
+  - Technical SEO Architecture Handbook: index.md
+  - WordPress REST SEO Automation: wordpress-seo-automation.md
+markdown_extensions:
+  - tables
+  - fenced_code
+  - toc:
+      permalink: true
