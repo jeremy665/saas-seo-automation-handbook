@@ -8,6 +8,8 @@ nav:
   - Technical SEO Architecture Handbook: index.md
   - WordPress REST SEO Automation: wordpress-seo-automation.md
   - Developer Documentation SEO Handbook (2026): developer-documentation-seo-2026.md
+  - AI Mention Tracking Tools Evaluation (2026): ai-mention-tracking-tools-evaluation-2026.md
+  - Programmatic SEO Directory Architecture (2026): programmatic-seo-directory-architecture-2026.md
 markdown_extensions:
   - tables
   - fenced_code
