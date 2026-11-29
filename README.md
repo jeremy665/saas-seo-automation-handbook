@@ -1,2 +1,6 @@
-# saas-seo-automation-handbook
-Technical handbook for programmatic SaaS SEO automation, SERP grounding, WordPress REST publishing, and crawl verification (2026).
+# SaaS SEO Automation Technical Handbook (2026)
+
+Open technical documentation covering five-stage SEO automation pipelines, live site coverage crawls, commercial keyword scoring gates, WordPress REST API publishing, and unauthenticated crawl verification.
+
+- Live HTML Handbook: https://saas-seo-automation-handbook.readthedocs.io/en/latest/
+- Reference platform: [The SEO Agent](https://www.theseoagent.ai/features/seo-automation)
